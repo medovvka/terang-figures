@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Economy — Terang</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="economy">
+  <div class="frame">
+    <nav class="rail" aria-label="Sections">
+      <a class="brand" href="index.html">Terang</a>
+      <p class="brand-note">Indonesia figures</p>
+      <a data-nav="home" href="index.html">Overview</a>
+      <a data-nav="population" href="population.html">People</a>
+      <a data-nav="economy" href="economy.html">Economy</a>
+      <a data-nav="prices" href="prices.html">Prices</a>
+      <a data-nav="labour" href="labour.html">Labour</a>
+      <a data-nav="trade" href="trade.html">Trade</a>
+      <a data-nav="provinces" href="provinces.html">Provinces</a>
+    </nav>
+    <main class="sheet" id="content">
+      <p class="kicker">03 · National accounts, 2024 · BPS, 5 February 2025</p>
+      <h1>Rp22,139 trillion</h1>
+      <p class="deck">Current-price GDP. Per person Rp78.6 million (USD 4,960.3). Real growth 5.03 percent, after 5.05 in 2023. Q4 was 5.02 percent on the year and 0.53 percent on the quarter. Java produced 57.02 percent of it and grew 4.92 percent.</p>
+      <section class="block">
+        <h2 id="series-title">Economic growth</h2>
+        <div class="switch" role="group" aria-label="Choose a series">
+          <button type="button" data-series="growth" aria-pressed="true">Growth</button>
+          <button type="button" data-series="inflation" aria-pressed="false">Inflation</button>
+          <button type="button" data-series="account" aria-pressed="false">Current account</button>
+        </div>
+        <p class="meta" id="series-unit"></p>
+        <svg class="chart" id="trend" aria-label="Selected annual series, 2019 to 2024"></svg>
+        <p class="note" id="series-source"></p>
+      </section>
+      <section class="block">
+        <h2>Who spent, 2024</h2>
+        <svg class="chart" id="expenditure" aria-label="Real growth of expenditure components in 2024"></svg>
+        <p class="note">Real growth, percent. Households, government, investment, exports and imports: Bank Indonesia Table 2.2, citing BPS, 2024 very preliminary. Nonprofit institutions: the BPS release of 5 February 2025.</p>
+        <table>
+          <thead><tr><th>Year</th><th class="num">Selected series</th></tr></thead>
+          <tbody id="series-rows"></tbody>
+        </table>
+      </section>
+      <footer class="colophon">
+        <p>Terang is an independent reading of public releases. It is not Badan Pusat Statistik and not Bank Indonesia.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="js/economy.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>People — Terang</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="population">
+  <div class="frame">
+    <nav class="rail" aria-label="Sections">
+      <a class="brand" href="index.html">Terang</a>
+      <p class="brand-note">Indonesia figures</p>
+      <a data-nav="home" href="index.html">Overview</a>
+      <a data-nav="population" href="population.html">People</a>
+      <a data-nav="economy" href="economy.html">Economy</a>
+      <a data-nav="prices" href="prices.html">Prices</a>
+      <a data-nav="labour" href="labour.html">Labour</a>
+      <a data-nav="trade" href="trade.html">Trade</a>
+      <a data-nav="provinces" href="provinces.html">Provinces</a>
+    </nav>
+    <main class="sheet" id="content">
+      <p class="kicker">02 · Population</p>
+      <h1>Two counts, one country</h1>
+      <p class="deck">The yearbook and the civil register are not the same measurement. Terang prints both, with the date each one refers to.</p>
+      <dl class="facts">
+        <div><dt>BPS mid-year 2024</dt><dd>281,603,800</dd></div>
+        <div><dt>Dukcapil, 30 Jun 2024</dt><dd>282,477,584</dd></div>
+        <div><dt>Census, Sep 2020</dt><dd>270,203,917</dd></div>
+      </dl>
+      <p class="note">Yearbook count: BPS, Statistical Yearbook of Indonesia 2025, via Kompas, 4 March 2025. Register: Ditjen Dukcapil, Data Kependudukan Semester I 2024, via ANTARA, 7 August 2024. Census: BPS, Population Census 2020.</p>
+      <section class="block">
+        <h2>Sex on the register</h2>
+        <div class="sex" aria-hidden="true"><i></i><i></i></div>
+        <p>Men 142,569,663 (50.47%). Women 139,907,921 (49.53%). The two add to the register. Kompas, 8 August 2024, quoting the same Dukcapil release.</p>
+      </section>
+      <section class="block">
+        <h2>Where the register lives</h2>
+        <svg class="chart" id="islands" aria-label="Share of the civil register by island group"></svg>
+        <p class="note">Rounded shares published with the release. They sum to 100.01 because of rounding. Java 55.93, Sumatra 21.81, Sulawesi 7.36, Kalimantan 6.18, Bali and Nusa Tenggara 5.56, Papua 2.00, Maluku 1.17.</p>
+      </section>
+      <section class="block">
+        <h2>Poverty, March 2024</h2>
+        <dl class="facts">
+          <div><dt>Poverty rate</dt><dd>9.03%</dd></div>
+          <div><dt>People</dt><dd>25.22 million</dd></div>
+          <div><dt>Line, per person</dt><dd>Rp582,932</dd></div>
+        </dl>
+        <p class="note">BPS, 1 July 2024. Down 0.33 percentage points from March 2023. Urban 7.09% (11.64 million). Rural 11.79% (13.58 million). The food line was Rp433,906, 74.44% of the total. A poor household averaged 4.78 people, so the household line was Rp2,786,415 a month. Province counts are on <a href="provinces.html">Provinces</a>.</p>
+      </section>
+      <footer class="colophon">
+        <p>Terang is an independent reading of public releases. It is not Badan Pusat Statistik and not Ditjen Dukcapil.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="js/population.js"></script>
+</body>
+</html>

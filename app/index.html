@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview — Terang</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="home">
+  <div class="frame">
+    <nav class="rail" aria-label="Sections">
+      <a class="brand" href="index.html">Terang</a>
+      <p class="brand-note">Indonesia figures</p>
+      <a data-nav="home" href="index.html">Overview</a>
+      <a data-nav="population" href="population.html">People</a>
+      <a data-nav="economy" href="economy.html">Economy</a>
+      <a data-nav="prices" href="prices.html">Prices</a>
+      <a data-nav="labour" href="labour.html">Labour</a>
+      <a data-nav="trade" href="trade.html">Trade</a>
+      <a data-nav="provinces" href="provinces.html">Provinces</a>
+    </nav>
+    <main class="sheet" id="content">
+      <p class="kicker">01 · Mid-year 2024</p>
+      <h1>Indonesia, in the releases</h1>
+      <p class="lead-num">281.6<span class="unit">million</span></p>
+      <p class="deck">People at mid-year 2024. BPS, Statistical Yearbook of Indonesia 2025, as reported by Kompas on 4 March 2025. The civil register on 30 June 2024 counted 282,477,584.</p>
+      <div class="stat-row">
+        <a href="economy.html"><strong>5.03%</strong><span>GDP growth, 2024</span></a>
+        <a href="prices.html"><strong>1.57%</strong><span>Inflation, Dec 2024</span></a>
+        <a href="labour.html"><strong>4.91%</strong><span>Unemployment, Aug 2024</span></a>
+        <a href="population.html"><strong>9.03%</strong><span>Poverty, Mar 2024</span></a>
+      </div>
+      <div class="split">
+        <section class="panel">
+          <h2>Growth, 2019–2024</h2>
+          <svg class="chart" id="growth" aria-label="Indonesia economic growth from 2019 to 2024"></svg>
+          <p class="note">Percent change in real GDP. Bank Indonesia Table 2.1, citing BPS. 2023 preliminary, 2024 very preliminary, and the same 5.03 percent as the BPS release of 5 February 2025.</p>
+        </section>
+        <section class="panel">
+          <h2>The six years</h2>
+          <table>
+            <thead><tr><th>Year</th><th class="num">Growth</th></tr></thead>
+            <tbody>
+              <tr><td>2019</td><td class="num">+5.02%</td></tr>
+              <tr><td>2020</td><td class="num">−2.07%</td></tr>
+              <tr><td>2021</td><td class="num">+3.70%</td></tr>
+              <tr><td>2022</td><td class="num">+5.31%</td></tr>
+              <tr><td>2023</td><td class="num">+5.05%</td></tr>
+              <tr><td>2024</td><td class="num">+5.03%</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <footer class="colophon">
+        <p>Terang is an independent reading of public releases. It is not Badan Pusat Statistik and not Ditjen Dukcapil. Each figure on this desk names the release it was taken from.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

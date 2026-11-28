@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provinces — Terang</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="provinces">
+  <div class="frame">
+    <nav class="rail" aria-label="Sections">
+      <a class="brand" href="index.html">Terang</a>
+      <p class="brand-note">Indonesia figures</p>
+      <a data-nav="home" href="index.html">Overview</a>
+      <a data-nav="population" href="population.html">People</a>
+      <a data-nav="economy" href="economy.html">Economy</a>
+      <a data-nav="prices" href="prices.html">Prices</a>
+      <a data-nav="labour" href="labour.html">Labour</a>
+      <a data-nav="trade" href="trade.html">Trade</a>
+      <a data-nav="provinces" href="provinces.html">Provinces</a>
+    </nav>
+    <main class="sheet" id="content">
+      <p class="kicker">07 · Civil register, 30 June 2024</p>
+      <h1>38 provinces</h1>
+      <p class="deck">Every provincial count below is from the Dukcapil semester I 2024 register. Added together they equal 282,477,584, the total in the 7 August 2024 release.</p>
+      <div class="tools">
+        <label for="q">Search</label>
+        <input id="q" type="search" autocomplete="off" placeholder="Province name">
+        <label for="sort">Sort</label>
+        <select id="sort">
+          <option value="people">People</option>
+          <option value="name">Name</option>
+        </select>
+      </div>
+      <div class="switch" role="group" aria-label="Island">
+        <button type="button" data-island="all" aria-pressed="true">All</button>
+        <button type="button" data-island="Java">Java</button>
+        <button type="button" data-island="Sumatra">Sumatra</button>
+        <button type="button" data-island="Kalimantan">Kalimantan</button>
+        <button type="button" data-island="Sulawesi">Sulawesi</button>
+        <button type="button" data-island="Bali and Nusa Tenggara">Bali–Nusa</button>
+        <button type="button" data-island="Maluku">Maluku</button>
+        <button type="button" data-island="Papua">Papua</button>
+      </div>
+      <p class="count-line" id="province-count" aria-live="polite"></p>
+      <p class="empty" id="province-empty" hidden>No province matches that search.</p>
+      <table>
+        <thead>
+          <tr><th>Province</th><th>Island</th><th class="num">People</th><th class="num col-share">Share</th></tr>
+        </thead>
+        <tbody id="province-rows"></tbody>
+      </table>
+      <p class="note">Source: Ditjen Dukcapil, Data Kependudukan Semester I 2024 (30 June 2024). The national total, the island shares, and the largest and smallest provinces were reported by ANTARA on 7 August 2024. The 38 rows are the provincial figures circulated from that release; their sum is the published total. Shares use that total. Open <a href="provinces.html?island=Java">Java only</a> or <a href="provinces.html?q=Papua">Papua in the name</a>.</p>
+      <footer class="colophon">
+        <p>Terang is an independent reading of public releases. It is not Ditjen Dukcapil.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="js/provinces.js"></script>
+</body>
+</html>

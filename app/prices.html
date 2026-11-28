@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prices — Terang</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="prices">
+  <div class="frame">
+    <nav class="rail" aria-label="Sections">
+      <a class="brand" href="index.html">Terang</a>
+      <p class="brand-note">Indonesia figures</p>
+      <a data-nav="home" href="index.html">Overview</a>
+      <a data-nav="population" href="population.html">People</a>
+      <a data-nav="economy" href="economy.html">Economy</a>
+      <a data-nav="prices" href="prices.html">Prices</a>
+      <a data-nav="labour" href="labour.html">Labour</a>
+      <a data-nav="trade" href="trade.html">Trade</a>
+      <a data-nav="provinces" href="provinces.html">Provinces</a>
+    </nav>
+    <main class="sheet" id="content">
+      <p class="kicker">04 · Consumer prices</p>
+      <h1>1.57% in December</h1>
+      <p class="deck">Year-on-year inflation in December 2024. The consumer price index stood at 106.80. Because the month is December, the year-to-date rate is the same 1.57 percent. Core inflation was 2.26 percent. BPS release, 2 January 2025.</p>
+      <section class="block">
+        <h2>December inflation, 2019–2024</h2>
+        <svg class="chart" id="inflation" aria-label="December year-on-year inflation, 2019 to 2024"></svg>
+        <p class="note">Bank Indonesia Table 2.1, citing BPS. The 2022 spike is 5.51 percent. December 2024 is the 1.57 percent in the January 2025 release.</p>
+      </section>
+      <section class="block">
+        <h2>Which basket moved</h2>
+        <svg class="chart" id="groups" aria-label="Inflation by expenditure group, December 2024"></svg>
+        <p class="note">Year on year, December 2024, from the same BPS release. Personal care and other services rose 7.02 percent. Transport fell 0.30 percent and information, communication and financial services fell 0.27 percent. The month-to-month rate was 0.44 percent, and core month-to-month was 0.17 percent.</p>
+      </section>
+      <section class="block">
+        <h2>The edges of the map</h2>
+        <table>
+          <thead><tr><th>Place</th><th class="num">Year on year</th><th class="num">Index</th></tr></thead>
+          <tbody>
+            <tr><td>Papua Pegunungan</td><td class="num">+5.36%</td><td class="num">111.80</td></tr>
+            <tr><td>Jayawijaya</td><td class="num">+5.36%</td><td class="num">111.80</td></tr>
+            <tr><td>Sulawesi Utara</td><td class="num">+0.44%</td><td class="num">107.28</td></tr>
+            <tr><td>Gorontalo province</td><td class="num">−0.79%</td><td class="num">106.60</td></tr>
+            <tr><td>Kota Gorontalo</td><td class="num">−1.10%</td><td class="num">105.07</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Highest and lowest provinces, and the cities named in the release. Jayawijaya matches the Papua Pegunungan figure because that is the release's wording.</p>
+      </section>
+      <footer class="colophon">
+        <p>Terang is an independent reading of public releases. It is not Badan Pusat Statistik.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="js/prices.js"></script>
+</body>
+</html>
